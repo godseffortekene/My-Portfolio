@@ -3,18 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ekene G. Chimarin — Public Policy Professional & Development Practitioner</title>
-  <meta name="description" content="Ekene G. Chimarin — Public Policy Professional, Development Practitioner, Digital Governance & AI Advocate. Nigeria Jubilee Fellow, Chatham House Policy Dialogist, IEP Ambassador." />
-  <meta name="keywords" content="Ekene Chimarin, Public Policy, Digital Governance, AI Education, Nigeria, Development, Electoral Administration, NJFP, Chatham House, IEP" />
-  <meta name="author" content="Ekene G. Chimarin" />
-  <meta property="og:title" content="Ekene G. Chimarin — Policy. Governance. Impact." />
+  <title>Ekene Godseffort Chimarin — Public Policy Professional & Development Practitioner</title>
+  <meta name="description" content="Ekene Godseffort Chimarin — Public Policy Professional, Development Practitioner, Digital Governance & AI Advocate. Nigeria Jubilee Fellow, Chatham House Policy Dialogist, IEP Ambassador." />
+  <meta name="keywords" content="Ekene Godseffort Chimarin, Public Policy, Digital Governance, AI Education, Nigeria, Development, Electoral Administration, NJFP, Chatham House, IEP" />
+  <meta name="author" content="Ekene Godseffort Chimarin" />
+  <meta property="og:title" content="Ekene Godseffort Chimarin — Policy. Governance. Impact." />
   <meta property="og:description" content="Human-centred policy professional driving inclusive, evidence-based governance across Nigeria and Sub-Saharan Africa." />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="robots" content="index, follow" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Average&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Average&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Cinzel:wght@400;600;700&family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet" />
   <style>
     :root {
       --teal:        #0b4a45;
@@ -40,6 +40,7 @@
       --font-body:    "Average", serif;
       --font-mono:    "Space Mono", monospace;
       --font-num:     "Cinzel", serif;
+      --font-phil:    "Philosopher", serif;
       --ease:         cubic-bezier(0.22, 1, 0.36, 1);
       --r:            5px;
     }
@@ -111,9 +112,13 @@
     [data-theme="light"] nav { background: rgba(243,237,226,0.88); }
     nav.scrolled { padding: 0.7rem 2.2rem; }
     .nav-logo {
-      font-family: var(--font-display); font-size: 1.25rem;
-      color: var(--gold-light); letter-spacing: 0.02em;
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      color: var(--gold-light);
+      letter-spacing: 0.01em;
+      white-space: nowrap; line-height: 1;
     }
+    .nav-logo span.logo-mid { font-style: normal; font-weight: inherit; }
     .nav-links { display: flex; gap: 2rem; align-items: center; }
     .nav-links a {
       font-family: var(--font-mono); font-size: 0.63rem;
@@ -193,13 +198,27 @@
       background: linear-gradient(90deg, var(--teal-light), transparent);
     }
     .hero-name {
-      font-family: var(--font-display);
-      font-size: clamp(3.2rem, 6.5vw, 5.8rem);
-      line-height: 1.04; color: var(--text);
-      margin-bottom: 0.5rem;
+      font-family: var(--font-phil);
+      font-size: clamp(2.9rem, 5.8vw, 5.4rem);
+      line-height: 1.08; color: var(--text);
+      margin-bottom: 0.7rem; font-weight: 700; font-style: normal;
       opacity: 0; animation: fadeSlideUp 0.7s var(--ease) 0.2s forwards;
+      letter-spacing: -0.01em;
     }
-    .hero-name em { color: var(--gold-light); font-style: normal; }
+    .hero-name .first {
+      display: block; color: var(--text);
+      font-weight: 700; font-style: normal;
+    }
+    .hero-name .middle {
+      display: block; color: var(--gold-light);
+      font-weight: 700; font-style: normal; letter-spacing: -0.01em;
+    }
+    .hero-name .last {
+      display: block;
+      background: linear-gradient(130deg, var(--text) 30%, var(--teal-light) 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      background-clip: text; font-weight: 700; font-style: normal;
+    }
     .hero-sub {
       font-family: var(--font-mono); font-size: 0.7rem;
       letter-spacing: 0.18em; text-transform: uppercase;
@@ -663,6 +682,229 @@
     .fade-in { opacity: 0; transform: translateY(18px); transition: all 0.55s var(--ease); }
     .fade-in.visible { opacity: 1; transform: none; }
 
+
+    /* ── SKIP LINK */
+    .skip-link {
+      position: absolute; top: -100px; left: 1rem; z-index: 9999;
+      background: var(--gold); color: var(--bg);
+      font-family: var(--font-mono); font-size: 0.7rem;
+      padding: 0.5rem 1rem; border-radius: var(--r);
+      transition: top 0.2s;
+    }
+    .skip-link:focus { top: 1rem; }
+
+    /* ── SECTION TRANSITIONS — alternate bg rhythm */
+    #about      { background: var(--bg); }
+    #experience { background: var(--surface); }
+    #impact     { background: var(--bg); }
+    #skills     { background: var(--surface); }
+    #education  { background: var(--bg); }
+    #certifications { background: var(--surface); }
+    #affiliations   { background: var(--bg); }
+    #contact    { background: var(--surface); }
+
+    /* ── ACTIVE NAV INDICATOR */
+    .nav-links a.nav-active { color: var(--gold-light); }
+    .nav-links a.nav-active::after { width: 100%; }
+
+    /* ── HERO NAME: middle-name accent removed — consistent weight/style across all three spans */
+
+    /* ── SECTION ACCENT BAR */
+    .divider-accent {
+      width: 48px; height: 2px; margin: 0 0 3rem 0;
+      background: linear-gradient(90deg, var(--gold), var(--teal-light));
+      border-radius: 2px;
+    }
+
+    /* ── TIMELINE: title hover gold */
+    .tl-item:hover .tl-title { color: var(--gold-light); }
+
+    /* ── IMPACT CARD: animated top accent line */
+    .impact-card::before {
+      content: ""; position: absolute;
+      top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, var(--teal), var(--gold));
+      transform: scaleX(0); transform-origin: left;
+      transition: transform 0.38s var(--ease);
+    }
+    .impact-card:hover::before { transform: scaleX(1); }
+
+    /* ── CERT ROW: left accent bar */
+    .cert-row { position: relative; overflow: hidden; }
+    .cert-row::before {
+      content: ""; position: absolute;
+      left: 0; top: 0; bottom: 0; width: 2px;
+      background: transparent; border-radius: 2px 0 0 2px;
+      transition: background 0.22s;
+    }
+    .cert-row:hover::before { background: var(--gold-mid); }
+
+    /* ── INFO ROW: left accent on hover */
+    .info-row {
+      border-left: 2px solid transparent;
+      transition: border-left-color 0.2s, background 0.2s;
+    }
+    .info-row:hover {
+      border-left-color: var(--gold);
+      transform: none;
+      background: var(--surface2);
+      padding-left: calc(1rem - 2px);
+    }
+
+    /* ── SMOOTH SECTION REVEAL: stagger children */
+    .reveal-stagger > * {
+      opacity: 0; transform: translateY(14px);
+      transition: opacity 0.5s var(--ease), transform 0.5s var(--ease);
+    }
+    .reveal-stagger.visible > * { opacity: 1; transform: none; }
+    .reveal-stagger.visible > *:nth-child(1) { transition-delay: 0s; }
+    .reveal-stagger.visible > *:nth-child(2) { transition-delay: 0.07s; }
+    .reveal-stagger.visible > *:nth-child(3) { transition-delay: 0.14s; }
+    .reveal-stagger.visible > *:nth-child(4) { transition-delay: 0.21s; }
+
+    /* ── AFFIL CARD: number badge */
+    .affil-num {
+      font-family: var(--font-num); font-size: 0.6rem;
+      letter-spacing: 0.15em; color: var(--text-dim);
+      margin-bottom: 0.5rem;
+    }
+
+    /* ── SECTION HEADING: refined spacing */
+    .sec-heading { margin-bottom: 0.5rem; }
+    .sec-heading + .divider-accent { margin-bottom: 2.8rem; }
+
+    /* ── STATS: gradient top border */
+    #stats { border-top: 1px solid transparent;
+      background: linear-gradient(var(--surface), var(--surface)) padding-box,
+      linear-gradient(90deg, var(--gold), var(--teal-light), var(--gold)) border-box;
+      border-top: 1px solid transparent;
+    }
+
+    /* ── SKILL TAGS: category colour variation */
+    .sg-card:nth-child(1) .sg-head { color: var(--gold-mid); }
+    .sg-card:nth-child(2) .sg-head { color: var(--teal-light); }
+    .sg-card:nth-child(3) .sg-head { color: var(--gold-light); }
+    .sg-card:nth-child(4) .sg-head { color: var(--teal-light); }
+    .sg-card:nth-child(2) .tag:hover,
+    .sg-card:nth-child(4) .tag:hover { border-color: var(--teal-light); }
+
+    /* ── PHOTO: subtle parallax shimmer on ring */
+    .photo-bg-ring { will-change: transform; }
+
+    /* ── CONTACT FORM: character counter feel */
+    .cf-ta:focus { border-color: var(--gold-mid); box-shadow: 0 0 0 3px var(--gold-glow); }
+
+    /* ── FOOTER: slim name signature */
+    .footer-sig {
+      font-family: var(--font-phil); font-size: 0.82rem;
+      font-style: normal; font-weight: 400;
+      color: var(--text-muted);
+      letter-spacing: 0.02em;
+    }
+
+    /* ── SCROLLED NAV: micro-shadow */
+    nav.scrolled {
+      box-shadow: 0 4px 32px rgba(0,0,0,0.35);
+    }
+
+    /* ── CHIP: active state on click */
+    .chip:active { transform: scale(0.96); }
+
+    /* ── BUTTON: active press state */
+    .btn-primary:active, .btn-ghost:active { transform: translateY(0) scale(0.98); }
+
+    /* ── MOBILE NAV: backdrop overlay feel */
+    .mobile-nav {
+      background: linear-gradient(160deg, var(--surface) 0%, var(--navy) 100%);
+    }
+
+    /* ── IMPACT ICON: gentle float */
+    .ic-icon {
+      display: inline-block;
+      animation: iconFloat 3s ease-in-out infinite;
+    }
+    .impact-card:nth-child(2) .ic-icon { animation-delay: 0.5s; }
+    .impact-card:nth-child(3) .ic-icon { animation-delay: 1s; }
+    .impact-card:nth-child(4) .ic-icon { animation-delay: 1.5s; }
+    .impact-card:nth-child(5) .ic-icon { animation-delay: 2s; }
+    .impact-card:nth-child(6) .ic-icon { animation-delay: 2.5s; }
+    @keyframes iconFloat {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-4px); }
+    }
+
+    /* ── AFFIL CARD: inner top accent */
+    .affil-card {
+      border-top: 2px solid transparent;
+      background-clip: padding-box;
+      transition: border-color 0.25s var(--ease), border-top-color 0.25s var(--ease),
+                  transform 0.25s var(--ease), box-shadow 0.25s var(--ease);
+    }
+    .affil-card:hover { border-top-color: var(--gold-mid); }
+
+    /* ── PRINT OPTIMISATION */
+    @media print {
+      nav, .hero-scroll-hint, .hero-btns, .theme-btn, .hamburger,
+      .photo-bg-ring, .photo-bg-ring2 { display: none; }
+      body { background: #fff; color: #000; }
+      section { padding: 2rem 0; page-break-inside: avoid; }
+      .hero-name .last { -webkit-text-fill-color: #000; }
+    }
+
+    /* ── FOCUS VISIBLE for keyboard nav */
+    :focus-visible {
+      outline: 2px solid var(--gold-light);
+      outline-offset: 3px;
+      border-radius: var(--r);
+    }
+
+    /* ── TEXT SELECTION COLOUR */
+    ::selection { background: rgba(176,125,32,0.28); color: var(--text); }
+
+    /* ── HERO NAME: block spacing between spans */
+    .hero-name .first  { margin-bottom: 0.02em; }
+    .hero-name .middle { margin-bottom: 0.02em; }
+
+    /* ── NAV LOGO: Marck Script sits a touch lower optically — nudge up */
+    .nav-logo { display: flex; align-items: center; line-height: 1.1; }
+
+    /* ── SMOOTH IMAGE RENDERING */
+    img { image-rendering: auto; -webkit-font-smoothing: antialiased; }
+
+    /* ── SECTION NUMBER: auto counter on sec-label */
+    .sec-number {
+      font-family: var(--font-num); font-size: 0.58rem;
+      letter-spacing: 0.2em; color: var(--text-dim);
+    }
+
+    /* ── STATS: hover tooltip feel */
+    .stat-cell { cursor: default; }
+
+    /* ── FORM: consistent placeholder weight */
+    .cf-input, .cf-ta, .cf-sel { font-weight: 400; }
+
+    /* ── TIMELINE: last item no bottom padding */
+    .tl-item:last-child { padding-bottom: 0; }
+
+    /* ── ABOUT LEAD: quote-like left rule refined */
+    .about-lead { border-left-width: 3px; }
+
+    /* ── FOOTER: align items baseline */
+    .footer-in { align-items: baseline; }
+    .footer-copy { display: flex; align-items: baseline; gap: 0.3rem; flex-wrap: wrap; }
+
+    /* ── LIGHT MODE: nav links readable */
+    [data-theme="light"] .nav-links a { color: var(--text-muted); }
+    [data-theme="light"] .nav-links a:hover { color: var(--teal); }
+    [data-theme="light"] .hero-eyebrow { color: var(--teal); }
+    [data-theme="light"] .chip { border-color: rgba(11,74,69,0.25); }
+
+    /* ── MOBILE: hero name smaller so it never wraps badly */
+    @media(max-width:480px) {
+      .hero-name { font-size: clamp(2.3rem, 11vw, 3.2rem); }
+      .nav-logo { font-size: 1rem; }
+    }
+
     /* ════════════════════ RESPONSIVE */
     @media(max-width:960px) {
       .hero-grid { grid-template-columns: 1fr; }
@@ -693,10 +935,11 @@
   </style>
 </head>
 <body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
 
 <!-- NAV -->
-<nav id="nav">
-  <a href="#hero" class="nav-logo">Ekene G.C.</a>
+<nav id="nav" aria-label="Main navigation">
+  <a href="#hero" class="nav-logo">Ekene G. Chimarin</a>
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
     <li><a href="#experience">Experience</a></li>
@@ -726,12 +969,13 @@
 </div>
 
 <!-- HERO -->
+<main id="main-content">
 <section id="hero">
   <div class="container">
     <div class="hero-grid">
       <div>
         <div class="hero-eyebrow">Policy · Governance · Digital Development</div>
-        <h1 class="hero-name display">Ekene G.<br/><em>Chimarin</em></h1>
+        <h1 class="hero-name"><span class="first">Ekene</span><span class="middle">Godseffort</span><span class="last">Chimarin</span></h1>
         <p class="hero-sub">Public Policy Professional &amp; Development Practitioner</p>
         <p class="hero-desc">Human-centred policy professional and development practitioner with a cross-sectoral background spanning public administration, digital governance, agricultural economics, and AI education — driving inclusive, evidence-based governance across Nigeria and Sub-Saharan Africa.</p>
         <div class="hero-chips">
@@ -797,6 +1041,8 @@
   <div class="container">
     <div class="sec-label">01 — Profile</div>
     <h2 class="sec-heading display">About Ekene</h2>
+    <div class="divider-accent"></div>
+    
     <div class="about-wrap">
       <div>
         <p class="about-lead">Cross-sectoral policy professional bridging public administration, digital governance, and AI education to advance inclusive governance for underserved communities.</p>
@@ -849,6 +1095,8 @@
   <div class="container">
     <div class="sec-label">02 — Career</div>
     <h2 class="sec-heading display">Work Experience</h2>
+    <div class="divider-accent"></div>
+    
     <div class="timeline">
 
       <div class="tl-item tl-current">
@@ -1013,6 +1261,8 @@
   <div class="container">
     <div class="sec-label">03 — Projects &amp; Impact</div>
     <h2 class="sec-heading display">Key Initiatives</h2>
+    <div class="divider-accent"></div>
+    
     <div class="impact-grid">
       <div class="impact-card">
         <span class="ic-num">01</span>
@@ -1066,6 +1316,8 @@
   <div class="container">
     <div class="sec-label">04 — Competencies</div>
     <h2 class="sec-heading display">Skills</h2>
+    <div class="divider-accent"></div>
+    
     <div class="skills-grid">
       <div class="sg-card fade-in">
         <div class="sg-head">⚙ Policy &amp; Governance</div>
@@ -1111,6 +1363,8 @@
   <div class="container">
     <div class="sec-label">05 — Academic</div>
     <h2 class="sec-heading display">Education</h2>
+    <div class="divider-accent"></div>
+    
     <div class="edu-grid">
       <div class="edu-card">
         <div class="edu-deg">Master of Public Administration (MPA)</div>
@@ -1134,6 +1388,8 @@
   <div class="container">
     <div class="sec-label">06 — Credentials</div>
     <h2 class="sec-heading display">Certifications</h2>
+    <div class="divider-accent"></div>
+    
     <div class="cert-grid">
       <div class="cert-row"><div class="cert-pip"></div><div><div class="cert-name">Cisco AI Business Practitioner</div><div class="cert-issuer">Cisco Networking Academy · 2026</div></div></div>
       <div class="cert-row"><div class="cert-pip"></div><div><div class="cert-name">Data Science Fundamentals</div><div class="cert-issuer">IBM · 2020</div></div></div>
@@ -1155,13 +1411,15 @@
   <div class="container">
     <div class="sec-label">07 — Memberships</div>
     <h2 class="sec-heading display">Fellowships &amp; Affiliations</h2>
+    <div class="divider-accent"></div>
+    
     <div class="affil-grid">
-      <div class="affil-card"><div class="affil-name">Nigeria Jubilee Fellows Programme (NJFP)</div><div class="affil-role">Talent Fellow</div><div class="affil-yr">UNDP / EU / Federal Govt · 2026–Present</div></div>
-      <div class="affil-card"><div class="affil-name">Chatham House — Common Futures Conversations</div><div class="affil-role">Policy Dialogist</div><div class="affil-yr">Chatham House, UK · 2026–Present</div></div>
-      <div class="affil-card"><div class="affil-name">Institute for Economics &amp; Peace (IEP)</div><div class="affil-role">Ambassador</div><div class="affil-yr">IEP Global · 2026–Present</div></div>
-      <div class="affil-card"><div class="affil-name">UN·SDSN Youth</div><div class="affil-role">SDGs Advocate — Cohort 8</div><div class="affil-yr">2026–Present</div></div>
-      <div class="affil-card"><div class="affil-name">LEAP Africa — YLDP</div><div class="affil-role">Fellow</div><div class="affil-yr">LEAP Africa · 2023</div></div>
-      <div class="affil-card"><div class="affil-name">Savvy Fellowship</div><div class="affil-role">Entrepreneurship Fellow</div><div class="affil-yr">Savvy · 2024</div></div>
+      <div class="affil-card"><div class="affil-num">01</div><div class="affil-name">Nigeria Jubilee Fellows Programme (NJFP)</div><div class="affil-role">Talent Fellow</div><div class="affil-yr">UNDP / EU / Federal Govt · 2026–Present</div></div>
+      <div class="affil-card"><div class="affil-num">02</div><div class="affil-name">Chatham House — Common Futures Conversations</div><div class="affil-role">Policy Dialogist</div><div class="affil-yr">Chatham House, UK · 2026–Present</div></div>
+      <div class="affil-card"><div class="affil-num">03</div><div class="affil-name">Institute for Economics &amp; Peace (IEP)</div><div class="affil-role">Ambassador</div><div class="affil-yr">IEP Global · 2026–Present</div></div>
+      <div class="affil-card"><div class="affil-num">04</div><div class="affil-name">UN·SDSN Youth</div><div class="affil-role">SDGs Advocate — Cohort 8</div><div class="affil-yr">2026–Present</div></div>
+      <div class="affil-card"><div class="affil-num">05</div><div class="affil-name">LEAP Africa — YLDP</div><div class="affil-role">Fellow</div><div class="affil-yr">LEAP Africa · 2023</div></div>
+      <div class="affil-card"><div class="affil-num">06</div><div class="affil-name">Savvy Fellowship</div><div class="affil-role">Entrepreneurship Fellow</div><div class="affil-yr">Savvy · 2024</div></div>
     </div>
   </div>
 </section>
@@ -1214,7 +1472,11 @@
 <footer>
   <div class="container">
     <div class="footer-in">
-      <div class="footer-copy">© 2026 Ekene G. Chimarin · All rights reserved</div>
+      <div class="footer-copy">
+        <span class="footer-sig">Ekene G. Chimarin</span>
+        <span style="margin:0 0.5rem;color:var(--border);">·</span>
+        © 2026 · All rights reserved
+      </div>
       <div class="footer-links">
         <a href="#hero">Top</a>
         <a href="#experience">Experience</a>
@@ -1224,9 +1486,24 @@
       </div>
     </div>
   </div>
+</main>
 </footer>
 
 <script>
+  // ── READING PROGRESS BAR
+  const progressBar = document.createElement("div");
+  Object.assign(progressBar.style, {
+    position: "fixed", top: "0", left: "0", height: "2px", width: "0%",
+    background: "linear-gradient(90deg, var(--teal-light), var(--gold-light))",
+    zIndex: "201", transition: "width 0.1s linear", pointerEvents: "none"
+  });
+  document.body.appendChild(progressBar);
+  window.addEventListener("scroll", () => {
+    const scrolled = window.scrollY;
+    const total = document.documentElement.scrollHeight - window.innerHeight;
+    progressBar.style.width = (scrolled / total * 100).toFixed(2) + "%";
+  }, { passive: true });
+
   // Theme
   const html = document.documentElement;
   const themeBtn = document.getElementById("themeBtn");
@@ -1236,21 +1513,29 @@
     themeBtn.textContent = dark ? "🌙" : "☀";
   });
 
-  // Nav scroll
+  // Nav scroll shrink + shadow
   const nav = document.getElementById("nav");
   window.addEventListener("scroll", () => {
     nav.classList.toggle("scrolled", window.scrollY > 60);
-  });
+  }, { passive: true });
 
   // Mobile nav
   const hamburger = document.getElementById("hamburger");
   const mobileNav = document.getElementById("mobileNav");
   const mobileClose = document.getElementById("mobileClose");
-  hamburger.addEventListener("click", () => mobileNav.classList.add("open"));
+  hamburger.addEventListener("click", () => {
+    mobileNav.classList.add("open");
+    mobileNav.querySelector("a").focus();
+  });
   mobileClose.addEventListener("click", () => mobileNav.classList.remove("open"));
   function closeMob() { mobileNav.classList.remove("open"); }
 
-  // Intersection observer
+  // Keyboard: Escape closes mobile nav
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape") mobileNav.classList.remove("open");
+  });
+
+  // Intersection observer for scroll animations
   const obs = new IntersectionObserver((entries) => {
     entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add("visible"); } });
   }, { threshold: 0.1 });
@@ -1260,8 +1545,9 @@
   document.querySelectorAll(".impact-card").forEach((c,i) => { c.style.transitionDelay = i*0.07 + "s"; });
   document.querySelectorAll(".affil-card").forEach((c,i) => { c.style.transitionDelay = i*0.06 + "s"; });
   document.querySelectorAll(".cert-row").forEach((c,i) => { c.style.transitionDelay = i*0.04 + "s"; });
+  document.querySelectorAll(".tl-item").forEach((c,i) => { c.style.transitionDelay = Math.min(i*0.05, 0.3) + "s"; });
 
-  // Count-up
+  // Count-up animation for stats
   function countUp(el) {
     const target = parseInt(el.dataset.target);
     const suffix = el.dataset.suffix || "";
@@ -1289,6 +1575,41 @@
     e.preventDefault();
     document.getElementById("cf").style.display = "none";
     document.getElementById("cfSuccess").style.display = "block";
+  }
+
+  // Active nav section highlight
+  const navSections = document.querySelectorAll("section[id]");
+  const navAnchors = document.querySelectorAll(".nav-links a");
+  const activateNav = () => {
+    let current = "";
+    navSections.forEach(sec => {
+      if (window.scrollY >= sec.offsetTop - 120) current = sec.getAttribute("id");
+    });
+    navAnchors.forEach(a => {
+      a.classList.toggle("nav-active", a.getAttribute("href") === "#" + current);
+    });
+  };
+  window.addEventListener("scroll", activateNav, { passive: true });
+  activateNav();
+
+  // Subtle cursor-aware parallax on hero photo
+  const heroSection = document.getElementById("hero");
+  const heroVisual = document.querySelector(".hero-visual");
+  const photoRing = document.querySelector(".photo-bg-ring");
+  if (heroVisual && photoRing) {
+    heroSection.addEventListener("mousemove", (e) => {
+      const rect = heroSection.getBoundingClientRect();
+      const cx = (e.clientX - rect.left) / rect.width - 0.5;
+      const cy = (e.clientY - rect.top) / rect.height - 0.5;
+      heroVisual.style.transform = `translate(${cx * 8}px, ${cy * 6}px)`;
+      photoRing.style.transform = `rotate(${cx * 12}deg)`;
+    }, { passive: true });
+    heroSection.addEventListener("mouseleave", () => {
+      heroVisual.style.transform = "";
+      photoRing.style.transform = "";
+    });
+    heroVisual.style.transition = "transform 0.6s cubic-bezier(0.22,1,0.36,1)";
+    photoRing.style.transition = "transform 0.8s cubic-bezier(0.22,1,0.36,1)";
   }
 </script>
 </body>
